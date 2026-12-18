@@ -1,15 +1,17 @@
-# PHP QR Code Generator – Apache + PHP 8.2
-FROM php:8.2-apache
+# PHP QR Code Generator – Apache + PHP 8.6
+FROM php:8.6-apache
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libpng-dev \
     libjpeg62-turbo-dev \
     libfreetype6-dev \
     libzip-dev \
+    libonig-dev \
     unzip \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install -j$(nproc) gd pdo_sqlite zip \
-    && apt-get purge -y libpng-dev libjpeg62-turbo-dev libfreetype6-dev libzip-dev \
+    && docker-php-ext-install -j$(nproc) gd mbstring zip \
+    && apt-mark manual libpng16-16t64 libjpeg62-turbo libfreetype6 libzip5 libonig5 \
+    && apt-get purge -y libpng-dev libjpeg62-turbo-dev libfreetype6-dev libzip-dev libonig-dev \
     && apt-get autoremove -y && rm -rf /var/lib/apt/lists/*
 
 # Apache: document root and mod_rewrite

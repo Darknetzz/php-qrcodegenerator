@@ -108,7 +108,7 @@ Use a specific version tag (e.g. `v1.1.0`) in production instead of `latest`.
 | `VERSION`       | App version (first line only; for zip installs; in git, version is from `git describe`) |
 | `scripts/post-commit.sample`, `post-checkout.sample`, `post-merge.sample` | Git hooks to keep `VERSION` in sync |
 | `scripts/docker-release.sh` | Build and push image to Docker Hub + GHCR (set `DOCKERHUB_IMAGE`, `GHCR_IMAGE`) |
-| `Dockerfile`, `.dockerignore` | Docker image (PHP 8.2 + Apache) |
+| `Dockerfile`, `.dockerignore` | Docker image (PHP 8.6 + Apache) |
 | `.htaccess`     | Apache rewrite (if needed); `data/.htaccess` protects the data directory |
 | `css/style.css`, `css/admin.css` | Styles for main page and admin |
 | `CHANGELOG.md`  | Release history |
