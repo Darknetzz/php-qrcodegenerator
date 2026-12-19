@@ -156,6 +156,7 @@ Example:
 
 ## License
 
-- This project: use as you like.
+- This project: [AGPL-3.0-or-later](LICENSE), Copyright (C) 2026 Kristian Røste. If you distribute a modified version, or let others use one over a network, you must offer them its source under the same license.
+- Code in `vendor/` keeps its own licenses.
 - chillerlan/php-qrcode: MIT (see [vendor/chillerlan/php-qrcode](https://github.com/chillerlan/php-qrcode)).  
 - “QR Code” is a registered trademark of DENSO WAVE INCORPORATED.

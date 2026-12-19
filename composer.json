@@ -1,6 +1,7 @@
 {
     "name": "local/qr-generator",
     "description": "QR code generator web app",
+    "license": "AGPL-3.0-or-later",
     "require": {
         "php": ">=8.2",
         "chillerlan/php-qrcode": "^5.0"
